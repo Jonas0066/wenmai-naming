@@ -1,0 +1,67 @@
+{
+  "schema": "WENMAI-PUBLIC-RELEASE-1",
+  "version": "3.0.1-oss.1",
+  "preparedAt": "2026-12-03T12:48:42.086132+08:00",
+  "repository": "https://github.com/Jonas0066/wenmai-naming",
+  "softwareLicense": "MIT",
+  "dataLicense": "See DATA-LICENSE.md",
+  "counts": {
+    "names": 7927,
+    "bindings": 7932,
+    "quotes": 3577,
+    "works": 1180,
+    "defaultCurated": 77
+  },
+  "verification": {
+    "productTestsPerPlatform": 46,
+    "independentTestsPerPlatform": 19,
+    "browserScenarios": 38,
+    "localFileNoNetwork": true,
+    "nativePlatforms": {
+      "windows": {
+        "os": "Windows",
+        "architecture": "AMD64",
+        "node": "v24.15.0",
+        "twoOfflineBuildsEqual": true
+      },
+      "wsl": {
+        "os": "Linux",
+        "architecture": "x86_64",
+        "node": "v24.15.0",
+        "twoOfflineBuildsEqual": true
+      },
+      "macos": {
+        "os": "Darwin",
+        "architecture": "arm64",
+        "node": "v25.8.1",
+        "twoOfflineBuildsEqual": true
+      }
+    }
+  },
+  "outputSHA256": {
+    "core.js": "091638a1ed6af6511ed09becc1779364efea23600bdffa82b56048935079b667",
+    "data/corpus.json": "8be1c945d647992f232d736176609a160e83a906875de9d9662b516f7ffe375e",
+    "data/names.json": "a241e395e96d5d85c626311685c72993a5a9fd6fa21573fe25b428925169a80f",
+    "data/works.json": "3d59ea1c5479ea3fc78808e60f3c143c04025cc4f301df989c5f2b3d3e53ac89",
+    "data/pinyin.json": "55866f44433442933faa7b3cbf989e66df99b07d8ca7f64671cfda212dcafbd6",
+    "data/curated.json": "6fa05dc114c6f0043562786c672985cb46b2026e3cf906c9bd05db94b0d92693",
+    "data/culture.json": "b9ed251e1ef676fa747d1c75868994e70c70ab481d8151038660f697f0df1364",
+    "data/surnames.json": "afe1b34a8b4e75de07c6f05811807ca05191d5762410502427db9737be8717fe",
+    "dist/文脉起名.html": "f9bbf7df91ca95846a90971076bc38e16e9219250033ddf953a7481423cfa9fd"
+  },
+  "scope": "Free open-source distribution; AI-assisted readings are not expert certification. No hosted production service is deployed by this release.",
+  "contracts": {
+    "input": "Surname and filters; optional birth wall-clock fields",
+    "output": "Source-bound name candidates and local exports",
+    "state": "Local ordinary preferences and source-specific shortlist; no persisted birth data",
+    "deduplication": "Exact surname/name/work/quote identity; no messages or business writes"
+  },
+  "knownLimits": [
+    "古籍为选录，版本与古训存在具体异说",
+    "姓氏和方言未穷尽；城市代表坐标未全核",
+    "简化生辰排序是文化参考，不作命运预测",
+    "收藏只存当前浏览器和入口"
+  ],
+  "privateOriginalReferenceTranslationsDistributed": false,
+  "culturalReadingsAndNamePopulationChanged": false
+}

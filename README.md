@@ -6,7 +6,7 @@
 
 ## 直接使用
 
-到 [Releases](https://github.com/Jonas0066/wenmai-naming/releases/latest) 下载 `wenmai-offline.html`，用现代浏览器直接打开。它是包含数据与程序的单文件；初次下载后无需联网。也可以下载本仓库，直接打开 `dist/文脉起名.html`。
+到 [Releases](https://github.com/Jonas0066/wenmai-naming/releases/tag/v3.0.1-oss.1) 下载 `wenmai-offline.html`，用现代浏览器直接打开。它是包含数据与程序的单文件；初次下载后无需联网。也可以下载本仓库，直接打开 `dist/文脉起名.html`。
 
 网页模式需静态服务器，例如在仓库目录运行 `python -m http.server 8080 --bind 127.0.0.1`，再打开 `http://127.0.0.1:8080/`。普通静态托管也可以，不需要后端。
 
