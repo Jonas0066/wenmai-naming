@@ -1,0 +1,16 @@
+{{header
+| title    = 冬夜讀書示子聿
+| section  = 
+| author   = 陸游
+| previous =
+| next     =
+| notes    ={{Textquality|25%}}
+| edition=yes
+}}
+
+<poem>
+古人學問無遺力，
+少壯工夫老始成。
+紙上得來終覺淺，
+絕知此事要躬行。
+</poem>

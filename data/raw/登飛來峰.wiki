@@ -1,0 +1,6 @@
+{{Header|title=|author=王安石|section=|times=北宋|previous=|next=|type=|from=王臨川集|notes=}}
+<onlyinclude><poem>
+飛來峰上千尋塔，聞說雞鳴見日升。
+不畏浮雲遮望眼，只緣身在最高層。
+</poem></onlyinclude>
+{{北宋作品}}

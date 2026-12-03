@@ -1,0 +1,25 @@
+{{header
+| title    = 明月皎夜光
+| section  = [[古詩十九首]]之第七首
+| noauthor = 
+| previous =  [[涉江採芙蓉]]
+| next     = [[冉冉孤生竹]] 
+| notes    = {{Textquality|75%}}↑ 《[[昭明文選/卷29#明月皎夜光|昭明文選·卷二十九]]》
+| edition= yes
+}}
+<onlyinclude>
+<poem>
+明月皎夜光　　促織鳴東壁
+玉衡指孟冬　　眾星何歷歷
+白露霑野草　　時節忽復易
+秋蟬鳴樹間　　玄鳥逝安適
+昔我同門友　　高舉振六翮
+不念攜手好　　棄我如遺跡
+南箕北有斗　　牽牛不負軛
+良無盤石固　　虛名復何益
+</poem>
+</onlyinclude>
+
+{{PD-old}}
+[[category:五言古诗]]
+[[category:古詩十九首]]

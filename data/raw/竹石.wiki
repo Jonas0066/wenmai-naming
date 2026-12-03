@@ -1,0 +1,7 @@
+{{Header|title=|author=鄭燮|section=|times=清|previous=|next=|type=詩|from=|notes=}}
+ 
+<poem>
+咬定青山不放鬆，立根原在破巖中。
+千磨萬擊還堅勁，任爾東西南北風。
+</poem>
+{{PD-old}}

@@ -1,0 +1,28 @@
+{{header
+|title = 龜雖壽
+|section =
+|author = 曹操
+|times = 東漢
+|previous =
+|next =
+|notes = {{Textquality|50%}}
+|edition = yes
+}}
+<onlyinclude>
+<templatestyles src="楷體/style.css" />
+<CENTER>
+<div class="Kaiti" style=" font-size:130%; ">
+<poem>
+神龜雖壽，猶有竟時。
+{{另|騰|螣}}蛇乘霧，終為土灰。
+老驥伏櫪，志在千里；
+烈士暮年，壯心不已。
+盈縮之期，不但在天；
+養怡之福，可得永年。
+幸甚至哉，歌以詠志。
+</poem>
+</div>
+</CENTER>
+</onlyinclude>
+{{東漢作品}}
+[[en:Translation:Though the Tortoise Lives Long]]

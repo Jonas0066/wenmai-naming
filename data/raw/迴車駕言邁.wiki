@@ -1,0 +1,22 @@
+{{header
+| title    = 迴車駕言邁
+| section  = [[古詩十九首]]之第十一首
+| noauthor = 
+| previous =  [[迢迢牽牛星]]
+| next     = [[東城高且長]] 
+| notes    = {{Textquality|75%}}↑ 《[[昭明文選/卷29#迴車駕言邁|昭明文選·卷二十九]]》
+| edition= yes
+}}
+<onlyinclude>
+<poem>
+迴車駕言邁　　悠悠涉長道
+四顧何茫茫　　東風搖百草
+所遇無故物　　焉得不速老
+盛衰各有時　　立身苦不早
+人生非金石　　豈能長壽考
+奄忽隨物化　　榮名以為寶
+</poem>
+</onlyinclude>
+{{PD-old}}
+[[category:五言古诗]]
+[[category:古詩十九首]]

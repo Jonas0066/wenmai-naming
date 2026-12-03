@@ -1,0 +1,19 @@
+{{header
+| title    = 短歌行
+| section  =
+| author   = 曹操
+|times    = 東漢
+| previous = [[短歌行其一 (曹操)|短歌行其一]]
+| next     = [[短歌行其二 (曹操)|短歌行其二]]
+| notes    ={{Textquality|75%}}
+}}
+<onlyinclude>
+
+==[[短歌行其一 (曹操)|短歌行其一]]==
+{{:短歌行其一 (曹操)}}
+==[[短歌行其二 (曹操)|短歌行其二]]==
+{{:短歌行其二 (曹操)}}
+</onlyinclude>
+==附註==
+<references />
+{{東漢作品}}

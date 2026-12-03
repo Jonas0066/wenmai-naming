@@ -1,0 +1,18 @@
+{{header
+| title    = 遊山西村
+| section  = 
+| author   = 陸游
+| previous = 
+| next     = 
+| notes    = {{Textquality|75%}}
+}}
+<onlyinclude>
+<poem>
+莫笑農家臘酒渾，豐年留客足雞豚。
+山重水複疑無路，柳暗花明又一村。
+簫鼓追隨春社近，衣冠簡樸古風存。
+從今若許閒乘月，拄杖無時夜叩門。
+</poem>
+</onlyinclude>
+{{南宋作品}}
+[[en:Translation:Touring Shanxi Village]]

@@ -1,0 +1,20 @@
+{
+  "name": "文脉起名 · 每个名字都有出处",
+  "short_name": "文脉起名",
+  "description": "宝宝起名与成人改名：默认精选AI初审，可展开完整古籍取字库；本地离线候选",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f1e5",
+  "theme_color": "#8a6d3b",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "version": "3.0.1-rc.2"
+}

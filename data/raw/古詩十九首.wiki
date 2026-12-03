@@ -1,0 +1,74 @@
+{{header
+| title    = 古詩十九首
+| section  = 
+| noauthor   = 
+| previous =
+| next     =
+| edition = yes
+| from = 古詩源
+| notes    = 《[[昭明文選/卷29#古詩一十九首|昭明文選·卷二十九]]》{{Textquality|75%}}
+}}
+{{Stanzabreak|[[行行重行行]]·之一}}
+{{:行行重行行}}
+
+{{Stanzabreak|[[青青河畔草]]·之二}}
+{{:青青河畔草}}
+
+{{Stanzabreak|[[青青陵上柏]]·之三}}
+{{:青青陵上柏}}
+
+{{Stanzabreak|[[今日良宴會]]·之四}}
+{{:今日良宴會}}
+
+{{Stanzabreak|[[西北有高樓]]·之五}}
+{{:西北有高樓}}
+
+{{Stanzabreak|[[涉江採芙蓉]]·之六}}
+{{:涉江採芙蓉}}
+
+{{Stanzabreak|[[明月皎夜光]]·之七}}
+{{:明月皎夜光}}
+
+{{Stanzabreak|[[冉冉孤生竹]]·之八}}
+{{:冉冉孤生竹}}
+
+{{Stanzabreak|[[庭中有奇樹]]·之九}}
+{{:庭中有奇樹}}
+
+{{Stanzabreak|[[迢迢牽牛星]]·之十}}
+{{:迢迢牽牛星}}
+
+{{Stanzabreak|[[迴車駕言邁]]·之十一}}
+{{:迴車駕言邁}}
+
+{{Stanzabreak|[[東城高且長]]·之十二}}
+{{:東城高且長}}
+
+{{Stanzabreak|[[驅車上東門]]·之十三}}
+{{:驅車上東門}}
+
+{{Stanzabreak|[[去者日以疎]]·之十四}}
+{{:去者日以疎}}
+
+{{Stanzabreak|[[生年不滿百]]·之十五}}
+{{:生年不滿百}}
+
+{{Stanzabreak|[[凜凜歲云暮]]·之十六}}
+{{:凜凜歲云暮}}
+
+{{Stanzabreak|[[孟冬寒氣至]]·之十七}}
+{{:孟冬寒氣至}}
+
+{{Stanzabreak|[[客從遠方來]]·之十八}}
+{{:客從遠方來}}
+
+{{Stanzabreak|[[明月何皎皎]]·之十九}}
+{{:明月何皎皎}}
+
+{{Rule|align=left|12em}}
+{{Smallrefs}}
+{{gototop}}
+{{南北朝作品}}
+[[category:古詩十九首|*]]
+[[Category:漢朝]]
+[[category:五言古诗]]

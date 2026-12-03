@@ -1,0 +1,11 @@
+{{Header|title=墨梅|author=王冕|section=|times=元|previous=|next=|type=詩|from=元詩紀事/卷21|from2=竹齋集|from3=御定厯代題畫詩類|notes=另見《[[列朝詩集/甲前05#墨梅|列朝詩集]]》。}}<onlyinclude>
+<section begin=v1 />
+
+<poem>{{另|我|吾}}家洗硯池{{另|頭|邊}}樹，{{另2|個個|一作「箇箇」，又作「朵朵」。}}花開淡墨痕。
+不要人誇{{另|好顏色|顏色好}}，只留清氣滿乾坤。</poem><section end=v1 />
+
+====另：《[[列朝詩集/甲前05#墨梅|列朝詩集]]》版====
+<section begin=v2 />
+<poem>我家洗硯池邊樹，朵朵花開淡墨痕。
+不要人誇好顏色，只留清氣滿乾坤。</poem><section end=v2 />
+</onlyinclude>{{元朝作品}}

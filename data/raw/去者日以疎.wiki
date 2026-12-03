@@ -1,0 +1,23 @@
+{{header
+| title    = 去者日以疎
+| section  = [[古詩十九首]]之第十四首
+| noauthor = 
+| previous =  [[驅車上東門]]
+| next     = [[生年不滿百]] 
+| notes    = {{Textquality|75%}}↑ 《[[昭明文選/卷29#去者日以疏|昭明文選·卷二十九]]》
+| edition= yes
+}}
+<onlyinclude>
+<poem>
+去者日以疎　　生者日以親
+出郭門直視　　但見丘與墳
+古墓犁為田　　松栢摧為薪
+白楊多悲風　　蕭蕭愁殺人
+思還故里閭　　欲歸道無因
+</poem>
+</onlyinclude>
+
+{{PD-old}}
+[[category:古詩十九首]]
+[[category:五言古诗]]
+[[Category:懷鄉詩]]

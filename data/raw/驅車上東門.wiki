@@ -1,0 +1,26 @@
+{{header
+| title    = 驅車上東門
+| section  = [[古詩十九首]]之第十三首
+| noauthor = 
+| previous =  [[東城高且長]]
+| next     = [[去者日以疎]] 
+| notes    = {{Textquality|75%}}↑ 《[[昭明文選/卷29#驅車上東門|昭明文選·卷二十九]]》
+| edition= yes
+}}
+<onlyinclude>
+<poem>
+驅車上東門　　遙望郭北墓
+白楊何蕭蕭　　松柏夾廣路
+下有陳死人　　杳杳即長暮
+潛寐黃泉下　　千載永不寤
+浩浩陰陽移　　年命如朝露
+人生忽如寄　　壽無金石固
+萬歲更相送　　聖賢莫能度
+服食求神仙　　多為藥所誤
+不如飲美酒　　被服紈與素
+</poem>
+</onlyinclude>
+
+{{PD-old}}
+[[category:五言古诗]]
+[[category:古詩十九首]]

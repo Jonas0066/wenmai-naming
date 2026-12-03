@@ -1,0 +1,32 @@
+{{header
+| title    = 庭中有奇樹
+| section  = [[古詩十九首]]之第九首
+| override_author = [[作者:枚乘|枚乘]] ?
+| previous =  [[冉冉孤生竹]]<br> ← [[蘭若生春陽|枚乘雜詩 其六]]
+| next     = [[迢迢牽牛星]] →<br>[[迢迢牽牛星|枚乘雜詩 其八]] 
+| notes    = {{Textquality|75%}}↑ 《[[昭明文選/卷29#庭中有奇樹|昭明文選·卷二十九]]》 <br>
+↑ 《[[玉臺新詠/01卷|玉臺新詠·卷一]]》<br>
+《[[昭明文選]]》注：「古詩，蓋不知作者，或-{云}-枚乘，疑不能明也。」<br>
+《[[玉臺新詠]]》認為此詩為枚乘所作。
+| edition= yes
+}}
+
+{{VH2|庭中有奇樹}}
+{{Vtext|}}
+{{VtextStart}}庭中有奇樹　　綠葉發華滋{{VtextEnd}}
+{{VtextStart}}攀條折其榮　　將以遺所思{{VtextEnd}}
+{{VtextStart}}馨香盈懷袖　　路遠莫致之{{VtextEnd}}
+{{VtextStart}}此物何足貴　　但感別經時{{VtextEnd}}
+
+<onlyinclude>
+<poem>
+庭中有奇樹　　綠葉發華滋
+攀條折其榮　　將以遺所思
+馨香盈懷袖　　路遠莫致之
+此物何足貴　　但感別經時
+</poem>
+</onlyinclude>
+{{西漢作品}}
+[[category:古詩十九首]]
+[[category:枚乘]]
+[[category:五言古诗]]

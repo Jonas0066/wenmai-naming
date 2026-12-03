@@ -1,0 +1,9 @@
+{{header|title=苔|section=|author=李咸用|times=唐|from=全唐詩/卷645|type=詩|notes=}}__TOC__<onlyinclude>
+<poem>
+幾年風雨跡，疉在石孱顔。
+生處景長靜，看來情儘閒。
+吟亭侵壞壁，藥院掩空關。
+每憶東行徑，移笻獨自還。
+</poem>
+</onlyinclude>
+{{footer}}{{唐朝作品}}

@@ -1,0 +1,23 @@
+{{header
+| title    = 春日
+| section  =
+| author   = 朱熹
+| times    = 南宋
+| previous =
+| next     =
+| from     = 晦庵先生朱文公文集 (四部叢刊本)/卷第二
+| notes    = }}
+<onlyinclude>
+<poem>
+勝日尋芳泗水濱
+無邊光景一時新
+等閒識得東風面
+萬紫千紅總是春
+</poem>
+</onlyinclude>
+{{南宋作品}}
+[[Category:朱熹]]  	 
+[[category:宋詩]]
+[[category:詠春詩]]
+[[category:千家詩]]
+[[Category:七言絕句]]

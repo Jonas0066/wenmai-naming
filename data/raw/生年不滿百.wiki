@@ -1,0 +1,21 @@
+{{header
+| title    = 生年不滿百
+| section  = [[古詩十九首]]之第十五首
+| noauthor = 
+| previous =  [[去者日以疎]]
+| next     = [[凜凜歲云暮|凜凜歲-{云}-暮]] →
+| notes    = {{Textquality|75%}}↑ 《[[昭明文選/卷29#生年不滿百|昭明文選·卷二十九]]》
+| edition= yes
+}}
+<onlyinclude>
+<poem>
+生年不滿百，常懷千歲憂。
+晝短苦夜長，何不秉燭遊！
+為樂當及時，何能待來茲？
+愚者愛惜費，但為後世嗤。
+仙人王子喬，難可與等期。
+</poem>
+</onlyinclude>
+{{南北朝作品}}
+[[category:五言古詩]]
+[[category:古詩十九首]]

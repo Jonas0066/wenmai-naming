@@ -1,0 +1,25 @@
+{{Textquality|75%}}
+{{header
+| title    = [[長歌行]]
+| section  = 
+| times    = 
+| override_author = 佚名
+| from  = 昭明文選/卷27
+| from2 = 藝文類聚/卷042
+| from3 = 樂府詩集/030卷
+| notes    = 
+}}
+<onlyinclude>
+<poem>
+青青園中葵，朝露待日晞。
+陽春布德澤，萬物生光輝。
+常恐秋節至，焜黃華葉衰。
+百川東到海，何時復西歸？
+少壯不努力，老大徒傷悲。
+</poem>
+</onlyinclude>
+
+{{PD-old}}
+
+[[Category:樂府詩]]
+[[Category:中国大陆义务教育语文课标优秀诗文背诵推荐篇目（1~6年级）]]

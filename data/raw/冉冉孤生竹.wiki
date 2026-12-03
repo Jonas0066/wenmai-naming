@@ -1,0 +1,26 @@
+{{header
+| title    = 冉冉孤生竹
+| section  = [[古詩十九首]]之第八首
+| noauthor = 佚名
+| previous = [[明月皎夜光]]
+| next     = [[庭中有奇樹]]
+| notes    = {{Textquality|75%}}↑ 《[[昭明文選/卷29#冉冉孤生竹|昭明文選·卷二十九]]》 <br>
+↑ 《[[玉臺新詠/01卷|玉臺新詠·卷一]]》
+| edition= yes
+}}
+<onlyinclude>
+<poem>
+冉冉孤生竹　　結根泰山阿
+與君為新婚　　兔絲附女蘿
+兔絲生有時　　夫婦會有宜
+千里遠結婚　　悠悠隔山陂
+思君令人老　　軒車來何遲
+傷彼蕙蘭花　　含英揚光輝
+過時而不-{采}-　　將隨秋草萎
+君亮執高節　　賤妾亦何為
+</poem>
+</onlyinclude>
+{{PD-old}}
+[[category:五言古诗]]
+[[category:古詩十九首]]
+[[Category:漢朝]]

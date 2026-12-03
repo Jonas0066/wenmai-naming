@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-03",
+ "inputSha": "510e12ade261904f062ffdc8a4a37f306d8d72fe442e38b96519d1735f8e9934",
+ "cleanLog": {
+  "pollution": [
+   {
+    "book": "诗经",
+    "poem": "南陔",
+    "line": "有其義而亡其辭。"
+   },
+   {
+    "book": "诗经",
+    "poem": "南陔",
+    "line": "(整篇仅说明/旁注，移除)"
+   },
+   {
+    "book": "诗经",
+    "poem": "崇丘",
+    "line": "有其義而亡其辭。"
+   },
+   {
+    "book": "诗经",
+    "poem": "崇丘",
+    "line": "(整篇仅说明/旁注，移除)"
+   },
+   {
+    "book": "诗经",
+    "poem": "柏舟 (邶風)",
+    "line": "毛詩序：「《柏舟》，言仁而不遇也。衞頃公之時，仁人不遇，小人在側。」"
+   },
+   {
+    "book": "诗经",
+    "poem": "由庚",
+    "line": "有其義而亡其辭。"
+   },
+   {
+    "book": "诗经",
+    "poem": "由庚",
+    "line": "(整篇仅说明/旁注，移除)"
+   },
+   {
+    "book": "诗经",
+    "poem": "由儀",
+    "line": "有其義而亡其辭。"
+   },
+   {
+    "book": "诗经",
+    "poem": "由儀",
+    "line": "(整篇仅说明/旁注，移除)"
+   },
+   {
+    "book": "诗经",
+    "poem": "白華 (鹿鳴之什)",
+    "line": "有其義而亡其辭。"
+   },
+   {
+    "book": "诗经",
+    "poem": "白華 (鹿鳴之什)",
+    "line": "(整篇仅说明/旁注，移除)"
+   },
+   {
+    "book": "诗经",
+    "poem": "華黍",
+    "line": "有其義而亡其辭。"
+   },
+   {
+    "book": "诗经",
+    "poem": "華黍",
+    "line": "(整篇仅说明/旁注，移除)"
+   },
+   {
+    "book": "楚辞",
+    "poem": "卜居",
+    "line": "(整篇仅说明/旁注，移除)"
+   },
+   {
+    "book": "楚辞",
+    "poem": "遠遊",
+    "line": "(整篇仅说明/旁注，移除)"
+   }
+  ],
+  "yunNotes": [
+   {
+    "book": "诗经",
+    "poem": "北風",
+    "from": "惠而好我，攜手同行，【韻：雱行】",
+    "to": "惠而好我，攜手同行，"
+   },
+   {
+    "book": "诗经",
+    "poem": "北風",
+    "from": "惠而好我，攜手同歸，【韻：霏歸】",
+    "to": "惠而好我，攜手同歸，"
+   },
+   {
+    "book": "诗经",
+    "poem": "北風",
+    "from": "惠而好我，攜手同車，【韻：烏車】",
+    "to": "惠而好我，攜手同車，"
+   }
+  ],
+  "sentenceFix": [
+   {
+    "book": "诸子名句",
+    "poem": "權脩",
+    "from": "一年之計，莫如樹穀；十年之計，莫如樹木；百年之計，莫如樹人",
+    "to": "一年之計，莫如樹穀；十年之計，莫如樹木；終身之計，莫如樹人",
+    "why": "管子·權脩冻结页作「終身之計」，通行引文「百年」非底本原文"
+   },
+   {
+    "book": "古文名篇",
+    "poem": "赤壁賦",
+    "from": "遺世獨立，羽化登仙",
+    "to": "遺世獨立，羽化而登僊",
+    "why": "前赤壁賦冻结页原文有「而」字且作「僊」（仙異體），旧辑录缺字"
+   },
+   {
+    "book": "古文名篇",
+    "poem": "歸去來兮辭",
+    "from": "雲無心以出岫，鳥倦知還",
+    "to": "雲無心以出岫，鳥倦飛而知還",
+    "why": "歸去來辭並序冻结页原文「鳥倦飛而知還」，旧辑录缺「飛而」"
+   }
+  ],
+  "eupr": 17,
+  "dedupMerged": 0
+ },
+ "verifyLog": {
+  "kept": 135,
+  "dropped": []
+ },
+ "editorial": {
+  "version": "3.0.1-oss.1",
+  "packSha256": "45f090f998840d76ed37256e5ccf8a86ec7b7364bb7321a6e250ced62f777fb7",
+  "names": 7927,
+  "quotes": 3577,
+  "bindings": 7932,
+  "defaultSelections": 77,
+  "preferredBankMigrations": [
+   {
+    "n": "思齐",
+    "before": {
+     "wk": "shijing-8d54880824263ea4",
+     "ls": "思齐大任，文王之母，思媚周姜。京室之妇，大姒嗣徽音，则百斯男。",
+     "pos": [
+      0,
+      1
+     ],
+     "contig": true,
+     "cultureQuoteId": "19a2c9d2f8826c104fa86ef2"
+    },
+    "after": {
+     "wk": "lunyu-2fe3c9e7b30af578",
+     "ls": "子曰：「见贤思齐焉，见不贤而内自省也。」",
+     "pos": [
+      6,
+      7
+     ],
+     "contig": true,
+     "cultureQuoteId": "68606d0c0e145ed1d7f7a98e"
+    }
+   },
+   {
+    "n": "知新",
+    "before": {
+     "wk": "songci-625c79d062b4af33",
+     "ls": "遥知新妆了，开朱户、应自待月西厢。",
+     "pos": [
+      1,
+      2
+     ],
+     "contig": true,
+     "cultureQuoteId": "8a008018b7f5a011f1e4c5da"
+    },
+    "after": {
+     "wk": "lunyu-a3c72c8665f1d7b7",
+     "ls": "子曰：「温故而知新，可以为师矣。」",
+     "pos": [
+      7,
+      8
+     ],
+     "contig": true,
+     "cultureQuoteId": "9647846f5995f07b6be3670b"
+    }
+   },
+   {
+    "n": "浩然",
+    "before": {
+     "wk": "tangshi-d4034ab36e771c5f",
+     "ls": "荒戍落黄叶，浩然离故关。",
+     "pos": [
+      6,
+      7
+     ],
+     "contig": true,
+     "cultureQuoteId": "f04ac46192ea14adf68b8c28"
+    },
+    "after": {
+     "wk": "zhuzi-41b785a43ad3d371",
+     "ls": "我善养吾浩然之气",
+     "pos": [
+      4,
+      5
+     ],
+     "contig": true,
+     "cultureQuoteId": "0176faedc68985ea537e32c8"
+    }
+   },
+   {
+    "n": "长风",
+    "before": {
+     "wk": "tangshi-2141a4eadc8cfd3a",
+     "ls": "长风连日作大浪，不能废人运酒舫。",
+     "pos": [
+      0,
+      1
+     ],
+     "contig": true,
+     "cultureQuoteId": "4c451793b8b659ff267fbd5a"
+    },
+    "after": {
+     "wk": "tangshi-4ed5b3b678a34573",
+     "ls": "长风破浪会有时，直挂云帆济沧海。",
+     "pos": [
+      0,
+      1
+     ],
+     "contig": true,
+     "cultureQuoteId": "d685b9519038633153f4d350"
+    }
+   },
+   {
+    "n": "厚德",
+    "before": {
+     "wk": "chuci-97fcf467d92ca20e",
+     "ls": "夫方圜之异形兮，势不可以相错。列子隐身而穷处兮，世莫可以寄托。众鸟皆有行列兮，凤独翔翔而无所薄。经浊世而不得志兮，愿侧身岩穴而自托。欲阖口而无言兮，尝被君之厚德。独便悁而怀毒兮，愁郁郁之焉极？念三年之积思兮，愿壹见而陈词。不及君而骋说兮，世孰可为明之？身寝疾而日愁兮，情沈抑而不扬。众人莫可与论道兮，悲精神之不通。",
+     "pos": [
+      78,
+      79
+     ],
+     "contig": true,
+     "cultureQuoteId": "2c31e1a9a3d0b924ab6a8066"
+    },
+    "after": {
+     "wk": "yijing-022f30077f14edb4",
+     "ls": "地势坤，君子以厚德载物。",
+     "pos": [
+      7,
+      8
+     ],
+     "contig": true,
+     "cultureQuoteId": "5888ad5917f14a61058df646"
+    }
+   }
+  ],
+  "quarantine": [
+   {
+    "n": "鹏",
+    "workId": "lunyu-387cab8c25c38957",
+    "verdict": "REJECT-THIS-BINDING-NOT-ANCIENT-BODY",
+    "reason": "拒收此假出处而不否定鹏字另有古典来源；须另核真句后才能重绑，不可编鹏程释义。",
+    "sourceEvidence": "private-review/references\\lunyu-inline-ref-contamination-and-omission-074.json",
+    "sourceEvidenceSha256": "6816dff680de9586f0d5c71c83fec3758f1fcebaf474e48b8989d05623dfbd1a",
+    "replacementCitation": "NONE-VERIFIED; DO-NOT-INVENT-OR-AUTO-REBIND",
+    "batch": 74,
+    "reviewReceipt": "private-review/receipts\\codex-review-074.json"
+   },
+   {
+    "n": "鹏涛",
+    "workId": "lunyu-387cab8c25c38957",
+    "verdict": "REJECT-THIS-BINDING-NOT-ANCIENT-BODY",
+    "reason": "该来源必须拒收，重名本身不是禁名理由；保留拒收账，另寻真古典须独立复核。",
+    "sourceEvidence": "private-review/references\\lunyu-inline-ref-contamination-and-omission-074.json",
+    "sourceEvidenceSha256": "6816dff680de9586f0d5c71c83fec3758f1fcebaf474e48b8989d05623dfbd1a",
+    "replacementCitation": "NONE-VERIFIED; DO-NOT-INVENT-OR-AUTO-REBIND",
+    "batch": 74,
+    "reviewReceipt": "private-review/receipts\\codex-review-074.json"
+   },
+   {
+    "n": "西书",
+    "workId": "lunyu-387cab8c25c38957",
+    "verdict": "REJECT-THIS-BINDING-NOT-ANCIENT-BODY",
+    "reason": "拒收现代机构片段冒古出处的绑定，不宣称西书在别处绝无文化，另绑须有真证。",
+    "sourceEvidence": "private-review/references\\lunyu-inline-ref-contamination-and-omission-074.json",
+    "sourceEvidenceSha256": "6816dff680de9586f0d5c71c83fec3758f1fcebaf474e48b8989d05623dfbd1a",
+    "replacementCitation": "NONE-VERIFIED; DO-NOT-INVENT-OR-AUTO-REBIND",
+    "batch": 74,
+    "reviewReceipt": "private-review/receipts\\codex-review-074.json"
+   },
+   {
+    "n": "德车",
+    "workId": "yijing-e856932fabd4d84c",
+    "verdict": "REJECT-THIS-BINDING-WRONG-SOURCE-TEXT",
+    "reason": "德车在vendor剥上九而同vendor小象已作得舆，周易正义169–175原得舆；本名已实质审读拒用，未认证该出典，接入必须修正文并改绑可信出处或保留拒用档，不能伪造替代。此前3项sourceProvenanceRejections保，新问题作为显式必修hold不遗漏。",
+    "sourceEvidence": "private-review/references\\mixed-classics-context-161.json",
+    "sourceEvidenceSha256": "e0b36c0f7ff5136db33254bf31e867cd231ec9763371a51070067da129a19321",
+    "batch": 161
+   }
+  ]
+ }
+}

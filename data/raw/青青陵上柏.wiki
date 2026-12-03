@@ -1,0 +1,25 @@
+{{header
+| title    = 青青陵上柏
+| section  = [[古詩十九首]]之第三首
+| noauthor = 
+| previous =  [[青青河畔草 (古詩)|青青河畔草]]
+| next     = [[今日良宴会]] 
+| notes    = {{Textquality|75%}}↑ 《[[昭明文選/卷29#青青陵上柏|昭明文選·卷二十九]]》 
+| edition= yes
+}}
+
+<onlyinclude>
+<poem>
+青青陵上柏　　磊磊澗中石
+人生天地間　　忽如遠行客
+斗酒相娛樂　　聊厚不為薄
+驅車策駑馬　　遊戲宛與洛
+洛中何鬱鬱　　冠帶自相索
+長衢羅夾巷　　王侯多第宅
+兩宮遙相望　　雙闕百餘尺
+極宴娛心意　　戚戚何所迫
+</poem>
+</onlyinclude>
+{{PD-old}}
+[[category:古詩十九首]]
+[[category:五言古诗]]

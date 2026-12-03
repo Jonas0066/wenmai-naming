@@ -1,0 +1,25 @@
+{{header
+| title    = 孟冬寒氣至
+| section  = [[古詩十九首]]之第十七首
+| noauthor = 佚名
+| previous =[[凜凜歲云暮|凜凜歲-{云}-暮]]
+| next     = [[客從遠方來]]
+| notes    = {{Textquality|75%}}↑ 《[[昭明文選/卷29#孟冬寒氣至|昭明文選·卷二十九]]》 <br>
+↑ 《[[玉臺新詠/01卷|玉臺新詠·卷一]]》
+| edition= yes
+}}
+<onlyinclude>
+<poem>
+孟冬寒氣至　　北風何慘慄
+愁多知夜長　　仰觀衆星列
+三五明月滿　　四五蟾兔缺
+客從遠方來　　遺我一書札
+上言長相思　　下言久離別
+置書懷袖中　　三歲字不滅
+一心抱區區　　懼君不識察
+</poem>
+</onlyinclude>
+{{PD-old}}
+[[category:五言古诗]]
+[[category:古詩十九首]]
+[[Category:漢朝]]

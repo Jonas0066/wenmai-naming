@@ -1,0 +1,23 @@
+{{header
+| title    = 客從遠方來
+| section  = [[古詩十九首]]之第十八首
+| noauthor = 佚名
+| previous = [[孟冬寒氣至]]
+| next     = [[明月何皎皎]]
+| notes    = {{Textquality|75%}}↑ 《[[昭明文選/卷29#客從遠方來|昭明文選·卷二十九]]》 <br>
+↑ 《[[玉臺新詠/01卷|玉臺新詠·卷一]]》
+| edition= yes
+}}
+<onlyinclude>
+<poem>
+客從遠方來　　遺我一端綺
+相去萬餘里　　故人心尚爾
+文彩雙鴛鴦　　裁為合歡被
+著以長相思　　緣以結不解
+以膠投漆中　　誰能別離此
+</poem>
+</onlyinclude>
+{{PD-old}}
+[[category:五言古诗]]
+[[category:古詩十九首]]
+[[Category:漢朝]]

@@ -1,0 +1,22 @@
+{{Header|title=觀書有感|author=朱熹|section=|times=南宋| type  = 七言絕句
+| previous = 
+| from     = 千家詩/卷三
+| notes    = 
+}}
+<onlyinclude>
+== 其一 ==
+<poem>
+半畝方塘一鑑開，
+天光雲影共徘徊。
+問渠那得清如許，
+為有源頭活水來。</poem>
+
+== 其二 ==
+<poem>昨夜江邊春水生，
+艨艟巨艦一毛輕。
+向來枉費推移力，
+此日中流自在行。
+</poem></onlyinclude>
+{{宋朝作品}}
+[[Category:宋詩]]
+[[Category:千家詩]]

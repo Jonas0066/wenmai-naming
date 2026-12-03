@@ -1,0 +1,40 @@
+{
+  "name": "wenmai-naming",
+  "version": "3.0.1-oss.1",
+  "description": "文脉起名：免费开源、本地离线的中文起名与古籍出处探索工具",
+  "scripts": {
+    "test": "node --test tools/test/data.test.js tools/test/core.test.js tools/test/cities-privacy-curated.test.js tools/test/regress2.test.cjs tools/test/shortlist-culture.test.cjs",
+    "build": "node tools/build.mjs",
+    "single": "node tools/build_single.mjs",
+    "check:release": "node tools/check_release.cjs"
+  },
+  "keywords": [
+    "chinese-names",
+    "offline",
+    "pwa",
+    "classical-chinese",
+    "起名"
+  ],
+  "author": "Jonas0066",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "lunar-typescript": "^1.8.6",
+    "opencc-js": "^1.4.2",
+    "pinyin-pro": "^3.29.5"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "homepage": "https://github.com/Jonas0066/wenmai-naming",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jonas0066/wenmai-naming.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Jonas0066/wenmai-naming/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

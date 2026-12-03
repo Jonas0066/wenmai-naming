@@ -1,0 +1,20 @@
+{{header
+|title=詠石灰
+|section=
+|author=于謙
+|times=明
+|previous=
+|next=
+|notes=又名'''《石灰吟》'''。
+}}
+<templatestyles src="楷體/style.css" />
+<CENTER>
+<div class="Kaiti" style=" font-size:130%; ">
+<poem>
+千錘萬{{另|击|凿}}出深山，烈火焚燒若等閒。
+{{另|粉骨碎身|粉身碎骨}}全不{{另|顧|怕}}，要留清白在人間。
+</poem>
+</div>
+</CENTER>
+{{PD-old}}
+[[Category:明文]]

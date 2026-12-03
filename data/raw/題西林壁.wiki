@@ -1,0 +1,21 @@
+{{header
+| title    = 題西林壁
+| section  =
+| times    = 北宋 
+| author   =蘇軾
+| previous = 
+| next     = 
+| notes    = {{Textquality|75%}}
+}}
+<onlyinclude>
+<templatestyles src="楷體/style.css" />
+<CENTER>
+<div class="Kaiti" style=" font-size:140%; ">
+<poem>
+ 橫看成嶺側成峰，遠近高低{{另|各不同|總不同、看山了、無一同、各不同、無不同}}。
+ 不識廬山真面目，{{另|祇|只}}緣身在此山中。
+</poem>
+</div>
+</CENTER>
+</onlyinclude>
+{{北宋作品}}
